@@ -1,0 +1,79 @@
+# -----------------------------
+# 🐍 Python
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# -----------------------------
+# 🌱 Virtual Environments
+# -----------------------------
+venv/
+.env/
+.venv/
+env/
+
+# -----------------------------
+# 🔐 Environment Variables
+# -----------------------------
+.env
+.env.*
+!.env.example
+
+# -----------------------------
+# 🧠 Jupyter / Data Science
+# -----------------------------
+.ipynb_checkpoints/
+
+# -----------------------------
+# 📊 Data Files (optional)
+# -----------------------------
+# Uncomment if you don't want to commit datasets
+# *.csv
+# *.xlsx
+# *.json
+
+# -----------------------------
+# 🖥️ OS Files
+# -----------------------------
+.DS_Store
+Thumbs.db
+
+# -----------------------------
+# 🧰 IDE / Editor
+# -----------------------------
+.vscode/
+.idea/
+
+# -----------------------------
+# 🧾 Logs & Temp Files
+# -----------------------------
+*.log
+*.tmp
+*.swp
+
+# -----------------------------
+# 🚀 Deployment / Misc
+# -----------------------------
+*.sqlite3
+*.db
+
+# -----------------------------
+# 🔥 AI / API Specific
+# -----------------------------
+# Ignore any local config files
+config.local.py
+
+# Cache from API responses (if added later)
+.cache/
+
+# -----------------------------
+# ✅ Allow Example Config
+# -----------------------------
+!.env.example
